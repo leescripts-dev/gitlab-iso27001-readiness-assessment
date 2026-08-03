@@ -1,69 +1,70 @@
 # GitLab ISO/IEC 27001:2022 Readiness Assessment
 
-A portfolio project demonstrating an ISO/IEC 27001:2022 Readiness Assessment performed using publicly available information from GitLab.
+> An independent ISO/IEC 27001:2022 readiness assessment of GitLab conducted using publicly available documentation.
 
 > **Disclaimer**
-> This project is an independent educational and professional portfolio case study. It is **not** an official audit, certification assessment, or representation of GitLab's Information Security Management System (ISMS). All observations are derived from publicly available documentation.
+>
+> This repository is an independent educational and professional portfolio project. It is **not** an official GitLab assessment, audit, or certification engagement. All observations are based solely on publicly available information published by GitLab.
 
 ---
 
-# Project Overview
+# Overview
 
-The objective of this project is to simulate an ISO/IEC 27001:2022 readiness assessment using publicly available documentation published by GitLab.
+This project demonstrates the methodology followed during an ISO/IEC 27001:2022 Readiness Assessment by analyzing GitLab's publicly available governance, security, privacy, and compliance documentation.
 
-The assessment follows a structured consulting methodology similar to that used during an ISO 27001 implementation or pre-certification engagement. Public evidence was collected, reviewed, and mapped against ISO/IEC 27001:2022 requirements to evaluate documented governance practices and identify areas requiring internal verification.
+The objective was to simulate a real-world GRC consulting engagement by collecting evidence, establishing an ISMS context, identifying assets, assessing Annex A controls, and documenting overall readiness.
 
 ---
 
 # Objectives
 
-- Understand GitLab's organizational and business context.
-- Collect and review publicly available security and governance documentation.
-- Map evidence to ISO/IEC 27001:2022 clauses.
+- Perform a public evidence-based ISO/IEC 27001:2022 readiness assessment.
+- Understand GitLab's business and organizational context.
+- Review publicly available governance and security documentation.
+- Develop core ISMS documentation.
+- Map documented practices to ISO/IEC 27001:2022 requirements.
 - Assess Annex A control applicability.
-- Identify information security risks.
-- Produce consulting-style ISMS documentation.
-- Demonstrate ISO 27001 readiness assessment methodology.
+- Produce professional consulting-style deliverables.
 
 ---
 
 # Assessment Scope
 
-The assessment includes publicly available documentation relating to:
+The assessment covers publicly available information relating to:
 
-- Organization and Business Context
+- Organizational Governance
 - Information Security Governance
 - Product Security
 - Security Compliance
 - Security Incident Response
 - Privacy & Data Protection
-- Secure Software Development
 - Trust & Assurance
+- Secure Software Development
 - Operational Resilience
 - AI Governance
 
-The assessment excludes:
+### Out of Scope
 
-- Internal documentation
+- Internal policies and procedures
 - Employee interviews
-- Technical testing
+- Technical assessments
+- Penetration testing
 - Configuration reviews
 - Internal audit records
-- Management review evidence
-- Control effectiveness testing
+- Management review records
+- Verification of operational control effectiveness
 
 ---
 
-# Methodology
+# Assessment Methodology
 
-The readiness assessment followed the phases below:
+The assessment followed a structured consulting approach:
 
 ### Phase 1 – Evidence Collection
 
-- Public document review
-- Evidence collection
-- Evidence register
-- Evidence working papers
+- Public evidence collection
+- Evidence review
+- Evidence documentation
 
 ### Phase 2 – ISMS Foundation
 
@@ -71,16 +72,16 @@ The readiness assessment followed the phases below:
 - Business Context
 - ISMS Scope
 
-### Phase 3 – Risk Assessment
+### Phase 3 – Asset Identification
 
-- Asset Identification
-- Risk Identification
-- Risk Assessment
-- Risk Register
+- Critical information assets
+- Business assets
+- Technology assets
 
 ### Phase 4 – Control Assessment
 
-- Statement of Applicability
+- ISO/IEC 27001 Clause Mapping
+- Annex A Statement of Applicability
 - Gap Assessment
 
 ### Phase 5 – Reporting
@@ -89,26 +90,26 @@ The readiness assessment followed the phases below:
 
 ---
 
-# Deliverables
+# Repository Contents
 
 | Document | Description |
 |----------|-------------|
-| Project Charter | Defines project objectives, scope, methodology, and deliverables |
-| Evidence Register | Catalog of publicly collected evidence used during the assessment |
-| Organization Profile | Overview of GitLab's business, governance, and operating model |
-| Business Context | Internal and external factors influencing the ISMS |
-| ISMS Scope | Proposed scope of the Information Security Management System |
-| Asset Register | Identification of critical information and technology assets |
-| Risk Register | Information security risks identified during the assessment |
-| Statement of Applicability | Annex A control applicability assessment |
-| Gap Assessment Report | Assessment of documented alignment with ISO/IEC 27001:2022 |
-| Executive Report | Summary of assessment findings and recommendations |
+| **Project Charter.docx** | Defines the project objectives, scope, methodology, and deliverables. |
+| **GitLab Evidence Register v1.0.xlsx** | Register of publicly collected evidence used throughout the assessment. |
+| **Organization Profile.docx** | Overview of GitLab's organization, business model, governance, and operating environment. |
+| **GitLab Business Context.docx** | Analysis of internal and external factors influencing the ISMS. |
+| **GitLab ISMS Scope.docx** | Proposed scope of the Information Security Management System. |
+| **GitLab Asset Register.docx** | Narrative documentation of identified information and business assets. |
+| **GitLab Asset Register.xlsx** | Structured asset inventory used during the assessment. |
+| **GitLab Statement of Applicability.docx** | Annex A control applicability assessment based on public evidence. |
+| **GitLab Gap Assessment Report.docx** | Comparison of publicly documented practices against ISO/IEC 27001:2022 requirements. |
+| **GitLab Executive Report.docx** | Executive summary of assessment findings and conclusions. |
 
 ---
 
 # Public Evidence Sources
 
-Evidence was collected from GitLab's publicly available resources, including:
+The assessment was conducted using publicly available GitLab resources, including:
 
 - GitLab Handbook
 - GitLab Trust Center
@@ -123,56 +124,31 @@ Evidence was collected from GitLab's publicly available resources, including:
 
 ---
 
-# Key Findings
-
-The assessment identified several strengths based on publicly available documentation, including:
-
-- Well-documented information security governance
-- Dedicated Product Security organization
-- Dedicated Security Compliance function
-- Mature Security Incident Response Team (SIRT)
-- Secure software development practices
-- Comprehensive Trust Center documentation
-- Strong transparency and documentation culture
-- Publicly documented privacy governance
-
-Certain areas, including internal audit records, management reviews, control effectiveness, and operational metrics, could not be independently verified because they are not publicly available.
-
----
-
-# Repository Structure
-
-```text
-GitLab-ISO27001-Readiness-Assessment/
-
-├── README.md
-├── 01_Project_Charter.pdf
-├── 02_Evidence_Register.xlsx
-├── 03_Organization_Profile.pdf
-├── 04_Business_Context.pdf
-├── 05_ISMS_Scope.pdf
-├── 06_Asset_Register.xlsx
-├── 07_Risk_Register.xlsx
-├── 08_Statement_of_Applicability.xlsx
-├── 09_Gap_Assessment_Report.pdf
-└── 10_Executive_Report.pdf
-```
-
----
-
 # Skills Demonstrated
 
 - ISO/IEC 27001:2022 Readiness Assessment
-- Information Security Governance
-- ISMS Documentation
+- Governance, Risk & Compliance (GRC)
+- Information Security Management Systems (ISMS)
 - Evidence Collection & Analysis
-- Clause Mapping
+- Organization & Business Context Assessment
+- Asset Identification
 - Annex A Control Assessment
-- Risk Assessment
-- Risk Management
-- Security Documentation Review
+- Statement of Applicability (SoA)
+- Gap Assessment
 - Executive Reporting
-- GRC Methodology
+- Security Documentation Review
+
+---
+
+# Key Outcome
+
+This portfolio project demonstrates a structured ISO/IEC 27001:2022 readiness assessment using publicly available evidence. It showcases the ability to:
+
+- Collect and evaluate security evidence.
+- Develop core ISMS documentation.
+- Assess Annex A control applicability.
+- Identify assessment gaps.
+- Produce professional consulting-style deliverables.
 
 ---
 
@@ -180,4 +156,4 @@ GitLab-ISO27001-Readiness-Assessment/
 
 This repository is intended solely for educational and professional portfolio purposes.
 
-The assessment is based exclusively on publicly available information published by GitLab. No internal documentation, systems, personnel, or confidential information were accessed during this project. The contents of this repository should not be interpreted as an official audit, certification assessment, or assurance opinion regarding GitLab's Information Security Management System.
+The assessment is based exclusively on publicly available information published by GitLab. No internal documentation, confidential information, systems, or personnel were accessed during this project. The contents of this repository should not be interpreted as an official audit, certification assessment, or assurance opinion regarding GitLab's Information Security Management System.
